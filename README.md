@@ -1,4 +1,4 @@
-# htb-writeups
+# Htb-writeups
 
 HackTheBox makinelerini çözerken aldığım notlar ve writeup'lar.
 
